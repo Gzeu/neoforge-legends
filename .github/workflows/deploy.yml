@@ -17,7 +17,7 @@ jobs:
       
       - name: Download WASM artifacts (if from workflow_run)
         if: github.event_name == 'workflow_run'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: web-dist
           path: web/dist
