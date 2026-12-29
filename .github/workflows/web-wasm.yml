@@ -26,7 +26,7 @@ jobs:
           wasm-pack build --target web --out-dir ../../web/dist --no-typescript
           ls -la ../../web/dist/
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: web-dist
           path: web/dist
